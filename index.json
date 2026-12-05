@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "fecha": "2026-12-04",
+  "titulo": "Bitcoin se desploma ~17% por miedo cuántico y desata margin calls",
+  "bajada": "Bitcoin cayó con fuerza en un día de liquidaciones en cadena, con el mercado en miedo extremo. Wall Street también sufrió: Nasdaq bajó 2% y el empleo de EE.UU. sorprendió a la baja.",
+  "url": "/noticias/2026-12-04",
+  "temas": [
+   "Bitcoin se desploma y el mercado entra en miedo extremo",
+   "Los temores cuánticos detrás de la venta: qué se sabe y qué no",
+   "Margin calls en cadena: Trump Media pone USD 25 millones",
+   "Strategy acumula pérdidas por casi USD 23.000 millones",
+   "Nvidia arrastra a la tecnología y el Nasdaq cae 2%",
+   "EE.UU. perdió 6.000 empleos en noviembre",
+   "Fidelity pide ETFs de NEAR y Hyperliquid"
+  ]
+ }
+]
