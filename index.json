@@ -1,5 +1,20 @@
 [
  {
+  "fecha": "2026-12-06",
+  "titulo": "Bitcoin se hunde cerca de USD 44.000 por el miedo a la amenaza cuántica",
+  "bajada": "El miedo a que la IA pueda romper la criptografía golpeó al mercado: bitcoin cayó a mínimos de USD 41.000 y el índice de miedo marca 8 sobre 100.",
+  "url": "/noticias/2026-12-06",
+  "temas": [
+   "Bitcoin se desploma y llega a perder los USD 41.000",
+   "OpenAI y Anthropic bajan el tono al riesgo sobre el cifrado",
+   "Binance pasa a la acción: migración post-cuántica y USD 10 millones",
+   "Se mueven bitcoins minados en los primeros años de la red",
+   "Trump Media cubre un margin call de un préstamo respaldado en bitcoin",
+   "Payward, la matriz de Kraken, obtiene aprobación condicional como banco fiduciario",
+   "Irán limita retiros bancarios en 8 exchanges de cripto"
+  ]
+ },
+ {
   "fecha": "2026-12-05",
   "titulo": "Bitcoin se desploma a USD 44.800 y el miedo extremo domina el mercado",
   "bajada": "El bitcoin cayó 11% en 24 horas por temores sobre la amenaza cuántica y una cascada de liquidaciones. Las empresas con préstamos respaldados en BTC ya reciben llamados de margen.",
