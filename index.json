@@ -1,5 +1,20 @@
 [
  {
+  "fecha": "2026-12-11",
+  "titulo": "Cripto y bolsas caen fuerte: miedo extremo, IA bajo presión y alerta cuántica",
+  "bajada": "Bitcoin cae 4,4% en 24 horas y el índice de miedo marca 5 sobre 100. Las acciones de IA sufren y los exchanges se preparan para la amenaza cuántica.",
+  "url": "/noticias/2026-12-11",
+  "temas": [
+   "Bitcoin cae 4,4% y el mercado cripto entra en miedo extremo",
+   "Las acciones de IA sufren otra rueda dura en Wall Street",
+   "Coinbase quiere blindar su Bitcoin contra la amenaza cuántica para enero",
+   "Un juez falla que el staking de Coinbase no es un valor",
+   "Un ETF de Bitcoin con triple apalancamiento pierde 16,5% en su debut",
+   "Choque entre la Casa Blanca y la gobernadora de la Fed Lisa Cook",
+   "Alerta de seguridad: billeteras Ledger viejas pueden exponer claves Taproot"
+  ]
+ },
+ {
   "fecha": "2026-12-10",
   "titulo": "La Fed subió tasas, Wall Street se asusta y el riesgo cuántico copa a cripto",
   "bajada": "La Reserva Federal subió la tasa un cuarto de punto y anticipó más subas. Los futuros del Nasdaq caen y el bitcoin ronda los USD 48.465 con miedo extremo en el mercado.",
