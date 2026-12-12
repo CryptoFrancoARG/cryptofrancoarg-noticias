@@ -1,5 +1,20 @@
 [
  {
+  "fecha": "2026-12-12",
+  "titulo": "Bitcoin rebota a USD 47.492 en pleno miedo extremo y la Fed sigue dura",
+  "bajada": "El mercado cripto sube levemente pero el sentimiento es de miedo extremo. Ledger confirmó una falla de seguridad y la Fed insiste con la suba de tasas.",
+  "url": "/noticias/2026-12-12",
+  "temas": [
+   "Bitcoin rebota cerca de USD 47.500 con el índice de miedo en 7",
+   "Ledger confirma una falla en su app de Bitcoin y amplía las actualizaciones",
+   "Bitcoin y la amenaza cuántica: migran USD 30.000 millones y TD Cowen baja su proyección",
+   "Goldman Sachs retira su ETF de ingresos con bitcoin",
+   "En EE. UU., los reguladores avanzan con reglas cripto aunque el Senado frenó la ley CLARITY",
+   "Argentina busca que acciones y bonos nazcan directamente en blockchain",
+   "Funcionarios de la Fed siguen preocupados por la inflación"
+  ]
+ },
+ {
   "fecha": "2026-12-11",
   "titulo": "Cripto y bolsas caen fuerte: miedo extremo, IA bajo presión y alerta cuántica",
   "bajada": "Bitcoin cae 4,4% en 24 horas y el índice de miedo marca 5 sobre 100. Las acciones de IA sufren y los exchanges se preparan para la amenaza cuántica.",
