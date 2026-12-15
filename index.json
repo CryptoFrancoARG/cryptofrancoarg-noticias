@@ -1,5 +1,20 @@
 [
  {
+  "fecha": "2026-12-15",
+  "titulo": "Bitcoin cae bajo los US$45.000 y Wall Street también sufre",
+  "bajada": "El miedo extremo domina: bitcoin cedió casi 7% en 24 horas, arrastrado por la caída tecnológica global. Hoy sale el dato de inflación mayorista de EE. UU.",
+  "url": "/noticias/2026-12-15",
+  "temas": [
+   "Bitcoin perdió los US$45.000 en medio de una liquidación global",
+   "Las acciones vinculadas a bitcoin caen más que bitcoin",
+   "Wall Street, en un punto crítico tras otra jornada a la baja",
+   "Los mercados esperan el dato de inflación mayorista de EE. UU.",
+   "EE. UU. abre el sistema de licencias para stablecoins",
+   "Vitalik propone elevar la seguridad criptográfica de Ethereum",
+   "Binance advierte sobre una falla de iOS que pone en riesgo wallets"
+  ]
+ },
+ {
   "fecha": "2026-12-14",
   "titulo": "Bitcoin corta 9 semanas en baja y los ETFs vuelven a recibir fondos",
   "bajada": "Bitcoin cerró su primera semana en alza tras nueve de pérdidas y los ETFs de bitcoin tuvieron entradas. El sentimiento sigue en miedo extremo y la Fed endurece el tono.",
