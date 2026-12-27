@@ -1,5 +1,20 @@
 [
  {
+  "fecha": "2026-12-27",
+  "titulo": "Navidad negra: hackeo a Coinbase y récord de robos a exchanges",
+  "bajada": "Coinbase perdió unos 86 millones de dólares en un hackeo el día de Navidad y Chainalysis estima que 2026 cierra con casi 9.000 millones robados a exchanges. Bitcoin, mientras tanto, se mueve cerca de los 49.000 dólares.",
+  "url": "/noticias/2026-12-27",
+  "temas": [
+   "Coinbase pierde unos 86 millones de dólares en un hackeo de Navidad",
+   "Los robos a exchanges se triplican y rozan los 9.000 millones en 2026",
+   "Bitcoin se mantiene cerca de los 49.000 dólares en medio de miedo extremo",
+   "Regulación cripto en EE.UU.: avances en 2026 y dudas para 2027",
+   "Colombia sanciona la Ley 2646 con un 5% para quienes tengan criptomonedas",
+   "Un inversor de Emiratos deja sus 49% en World Liberty Financial y su banco",
+   "Tether lleva USDT a la red principal de Bitcoin con un nuevo protocolo"
+  ]
+ },
+ {
   "fecha": "2026-12-26",
   "titulo": "Bitcoin roza los USD 50.000 en medio de miedo extremo y un robo a Coinbase",
   "bajada": "Bitcoin tocó los USD 50.000 en Navidad, pero hoy cotiza cerca de USD 49.200 con el mercado en miedo extremo. Coinbase sufrió un robo de fondos corporativos y hubo una brecha de seguridad en validadores de Lido.",
