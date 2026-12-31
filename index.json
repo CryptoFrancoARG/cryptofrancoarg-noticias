@@ -1,5 +1,20 @@
 [
  {
+  "fecha": "2026-12-31",
+  "titulo": "Bitcoin pasa los 51.000 dólares en medio de la alerta de la NSA por la seguridad cuántica",
+  "bajada": "Bitcoin subió más de 5% en 24 horas, con el índice de miedo todavía en 19. Pesan la advertencia de la NSA y una Fed que no descarta más suba de tasas.",
+  "url": "/noticias/2026-12-31",
+  "temas": [
+   "Bitcoin supera los 51.000 dólares y liquida unos 350 millones en posiciones cortas",
+   "La NSA vuelve a pedir migrar rápido a criptografía resistente a computadoras cuánticas",
+   "Ethereum avanza hacia billeteras a prueba de computadoras cuánticas",
+   "Las actas de la Fed muestran apertura a seguir subiendo tasas, incluso con saltos mayores",
+   "Wall Street llega al último día del año con caídas y menos baratas de lo que parece",
+   "Las pérdidas por hackeos en cripto se triplicaron en 2026 y alcanzan un récord",
+   "Binance cierra cuentas en España y Estados Unidos prohíbe apuestas sobre guerra"
+  ]
+ },
+ {
   "fecha": "2026-12-30",
   "titulo": "Cripto en miedo extremo: Coinbase pierde US$87,5M y se frenan los perpetuos de acciones",
   "bajada": "El mercado sigue en miedo extremo con bitcoin cerca de US$48.600. Hubo un hackeo a Coinbase, un freno judicial a productos de la CFTC y se espera la minuta de la Fed.",
