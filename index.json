@@ -1,5 +1,20 @@
 [
  {
+  "fecha": "2027-01-01",
+  "titulo": "Bitcoin pelea los USD 50.000 y cierra su segundo año en rojo",
+  "bajada": "Bitcoin ronda los USD 49.400 tras caer 3,6% en 24 horas y termina 2026 con pérdidas por segundo año seguido. Wall Street arranca 2027 con cautela y el miedo domina el mercado.",
+  "url": "/noticias/2027-01-01",
+  "temas": [
+   "Bitcoin cierra 2026 en rojo por segundo año consecutivo",
+   "Cómo los temores por IA y computación cuántica hundieron a Bitcoin",
+   "Alertan por USD 500 millones en protocolos de privacidad de Ethereum",
+   "Las acciones cripto tuvieron un 2026 muy duro",
+   "Wall Street arranca 2027 con cautela y una señal técnica negativa",
+   "Petróleo: mayor suba anual en cinco años por tensión con Irán",
+   "El mercado de bonos lanza una advertencia del 5% para 2027"
+  ]
+ },
+ {
   "fecha": "2026-12-31",
   "titulo": "Bitcoin pasa los 51.000 dólares en medio de la alerta de la NSA por la seguridad cuántica",
   "bajada": "Bitcoin subió más de 5% en 24 horas, con el índice de miedo todavía en 19. Pesan la advertencia de la NSA y una Fed que no descarta más suba de tasas.",
